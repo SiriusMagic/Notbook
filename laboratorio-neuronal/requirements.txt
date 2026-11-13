@@ -1,7 +1,6 @@
 # Librerías que usan los cuadernos del laboratorio neuronal.
-# Cada cuaderno instala lo que necesita con "pip install"; este archivo sirve para:
-#   - instalar todo de una vez:  pip install -r laboratorio-neuronal/requirements.txt
-#   - que Dependabot avise si alguna versión mínima tiene un fallo de seguridad.
+# Cada cuaderno instala lo que necesita con "pip install"; este archivo sirve para instalar todo de una vez:
+#   pip install -r laboratorio-neuronal/requirements.txt
 # Los mínimos están puestos en versiones sin vulnerabilidades conocidas.
 
 # Núcleo

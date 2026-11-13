@@ -85,7 +85,7 @@ Lo mejor de cada familia contra la industria. 🟢 gana o empata usando mucho me
 ## Seguridad y mantenimiento
 
 - **Revisión automática** (`.github/workflows/check.yml`): en cada cambio comprueba que los cuadernos tengan formato válido, que no tengan llaves de API ni resultados guardados, y avisa de errores de sintaxis. También corre las pruebas de `laboratorio/` (`pytest`).
-- **Dependabot** vigila `laboratorio-neuronal/requirements.txt` y `laboratorio/requirements.txt`: avisa de fallos de seguridad y propone actualizaciones una vez al mes, agrupadas.
+- Las dependencias de `laboratorio-neuronal/requirements.txt` y `laboratorio/requirements.txt` **no** se actualizan solas (se quitó Dependabot): se suben a mano cuando hace falta.
 - `torch.load` usa `weights_only=True` (solo carga pesos, no código) y los archivos `joblib` llevan un aviso de cargar solo archivos propios.
 - PyTorch Geometric se instala desde PyPI, sin instalaciones desde URLs externas.
 
